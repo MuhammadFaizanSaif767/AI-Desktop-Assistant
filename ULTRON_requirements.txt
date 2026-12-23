@@ -1,0 +1,27 @@
+# ULTRON core AI, GUI, voice and audio
+numpy
+requests
+PySide6
+pyttsx3
+sounddevice
+faster-whisper
+av<16
+
+# Windows desktop automation
+pyautogui
+pyperclip
+pygetwindow
+psutil
+pywinauto
+send2trash
+
+# Office and document formats
+python-docx
+openpyxl
+python-pptx
+pypdf
+reportlab
+odfpy
+Pillow
+pytesseract
+playwright

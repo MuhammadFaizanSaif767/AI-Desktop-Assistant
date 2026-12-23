@@ -1,0 +1,63 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local AI models and browser binaries
+vosk-model/
+.browsers/
+
+# Build and release artifacts
+build/
+dist/
+release/
+.installer/
+*.spec.bak
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+user_data/
+data/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+token.json
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+~$*
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Local source backups
+backups/
+# Runtime-generated performance data
+memory/*.jsonl
+
+# Recorded audio
+acceptance_tests/*.wav
